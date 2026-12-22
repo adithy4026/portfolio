@@ -1,0 +1,20 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: arial;
+    text-align: center;
+    padding: 40px;
+}       
+
+h1 {
+    color: skyblue;
+    font-size: 50px;
+}
+
+h2 {
+    color: skyblue;
+}
+
+a {
+    color: yellow;
+}
